@@ -1,0 +1,10 @@
+google-generativeai
+python-dotenv
+elevenlabs
+moviepy
+Pillow
+pypdf
+requests
+numpy
+imageio
+imageio-ffmpeg
